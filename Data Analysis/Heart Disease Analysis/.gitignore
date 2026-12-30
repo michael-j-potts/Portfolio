@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database
+data/*.db
+data/*.db-journal
+
+# Generated data
+data/raw/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
