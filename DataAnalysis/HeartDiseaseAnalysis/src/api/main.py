@@ -31,7 +31,7 @@ def health_check():
 
 @app.get("/api/v1/observations")
 def get_observations(
-    limit: int = Query(default = 100, ge = 1, le = 303),
+    limit: int = Query(default = 100, ge = 1, le = 1500),
     offset: int = Query(default = 0, ge = 0)
 ):
     query = text("""
@@ -39,7 +39,7 @@ def get_observations(
         FROM analytics_heart_disease
         LIMIT :limit OFFSET :offset
         """)
-    with engine.connect as connection:
+    with engine.connect() as connection:
         result = connection.execute(
             query,
             {

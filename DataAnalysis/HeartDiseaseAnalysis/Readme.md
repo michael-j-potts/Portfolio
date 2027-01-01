@@ -35,6 +35,8 @@ The processed data is exposed through a REST API and a simple interactive analyt
 
 **Start the API**: python -m uvicorn src.api.main:app --reload
 
+**API URL**: http://127.0.0.1:8000/docs
+
 **In a separate terminal, start the dashboard**: python -m streamlit run src/dashboard/app.py
 
 ## Run Tests
